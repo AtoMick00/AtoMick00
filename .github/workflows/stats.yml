@@ -1,0 +1,32 @@
+name: Update stats
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/stats/**", ".github/workflows/stats.yml"]
+
+permissions:
+  contents: write
+
+concurrency: stats
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install fonttools==4.67.0 brotli==1.2.0 uharfbuzz==0.57.0
+      - run: python .github/stats/build.py
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/shell-stats.svg assets/shell-stats-mobile.svg
+          git diff --cached --quiet || { git commit -m "Update stats" && git push; }

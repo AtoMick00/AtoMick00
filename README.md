@@ -14,6 +14,11 @@
 </picture>
 
 <picture>
+  <source media="(max-width: 600px)" srcset="assets/shell-stats-mobile.svg">
+  <img src="assets/shell-stats.svg" width="100%" alt="Contribution graph of the last year, stats and main languages of my repositories">
+</picture>
+
+<picture>
   <source media="(max-width: 600px)" srcset="assets/shell-deploy-mobile.svg">
   <img src="assets/shell-deploy.svg" width="100%" alt="./deploy.sh: plan, script, test, deploy, monitor">
 </picture>
