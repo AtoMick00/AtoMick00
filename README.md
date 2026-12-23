@@ -1,16 +1,19 @@
-## Hi there 👋
+# Ciao, sono Michael 👋
 
-<!--
-**AtoMick00/AtoMick00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT SysAdmin** in ambito MSP, di base a Bergamo.  
+Gestisco infrastrutture multi-cliente e automatizzo quello che si ripete.
 
-Here are some ideas to get you started:
+### 🖥️ Infrastruttura
+![Stack](https://skillicons.dev/icons?i=windows,linux,powershell,bash,docker,vim)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
+![Hyper-V](https://img.shields.io/badge/Hyper--V-0078D4?style=for-the-badge)
+![Veeam](https://img.shields.io/badge/Veeam-00B336?style=for-the-badge&logo=veeam&logoColor=white)
+
+### 🔧 Cosa faccio
+- Windows Server e Active Directory
+- Virtualizzazione e backup
+- Container con Docker e Podman
+- Script PowerShell, Python e bash con l'aiuto dell'AI
+- Web app e gestionali
