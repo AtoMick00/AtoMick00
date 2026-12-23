@@ -17,3 +17,15 @@ Gestisco infrastrutture multi-cliente e automatizzo quello che si ripete.
 - Container con Docker e Podman
 - Script PowerShell, Python e bash con l'aiuto dell'AI
 - Web app e gestionali
+
+### 🚀 Progetti
+| Progetto | Stack |
+|---|---|
+| Monitoraggio centralizzato dei backup | FastAPI · React · PostgreSQL |
+| Autenticazione RADIUS con Google LDAP | FreeRADIUS · Node.js · PostgreSQL |
+| Gestione di access point via SSH | C# |
+| Streaming privato per eventi live | MediaMTX · Caddy |
+| Gioco 3D multiplayer | TypeScript |
+| Siti e gestionali per attività locali | TypeScript |
+
+![Dev](https://skillicons.dev/icons?i=ts,js,cs,nodejs,react,fastapi,postgres)
